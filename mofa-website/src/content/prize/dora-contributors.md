@@ -3,7 +3,7 @@ type: "contributors"
 category: "dora"
 title: "Dora-rs Contributors"
 title_zh: "Dora-rs 贡献者"
-last_updated: "2026-11-30"
+last_updated: "2026-12-02"
 repositories: ["dora-rs/dora"]
 total_contributors: 126
 ---
@@ -11,7 +11,7 @@ total_contributors: 126
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-11-30
+**最后更新**: 2026-12-02
 **总贡献者数**: 126
 **数据来源**: dora-rs/dora
 
@@ -19,7 +19,7 @@ total_contributors: 126
 
 
 ### phil-opp
-- **Contributions**: 3107
+- **Contributions**: 3113
 - **Avatar**: https://avatars.githubusercontent.com/u/1131315?v=4
 - **GitHub**: https://github.com/phil-opp
 - **Repositories**: dora-rs/dora
@@ -72,16 +72,16 @@ total_contributors: 126
 - **GitHub**: https://github.com/sanyyam0305
 - **Repositories**: dora-rs/dora
 
+### bobdingAI
+- **Contributions**: 33
+- **Avatar**: https://avatars.githubusercontent.com/u/4655609?v=4
+- **GitHub**: https://github.com/bobdingAI
+- **Repositories**: dora-rs/dora
+
 ### Michael-J-Ward
 - **Contributions**: 32
 - **Avatar**: https://avatars.githubusercontent.com/u/3186847?v=4
 - **GitHub**: https://github.com/Michael-J-Ward
-- **Repositories**: dora-rs/dora
-
-### bobdingAI
-- **Contributions**: 30
-- **Avatar**: https://avatars.githubusercontent.com/u/4655609?v=4
-- **GitHub**: https://github.com/bobdingAI
 - **Repositories**: dora-rs/dora
 
 ### drindr
@@ -414,6 +414,12 @@ total_contributors: 126
 - **GitHub**: https://github.com/pojeesahil
 - **Repositories**: dora-rs/dora
 
+### mac146
+- **Contributions**: 2
+- **Avatar**: https://avatars.githubusercontent.com/u/201369671?v=4
+- **GitHub**: https://github.com/mac146
+- **Repositories**: dora-rs/dora
+
 ### kingchou007
 - **Contributions**: 2
 - **Avatar**: https://avatars.githubusercontent.com/u/44578147?v=4
@@ -456,6 +462,12 @@ total_contributors: 126
 - **GitHub**: https://github.com/Aschenbath
 - **Repositories**: dora-rs/dora
 
+### ace-ify
+- **Contributions**: 2
+- **Avatar**: https://avatars.githubusercontent.com/u/175322711?v=4
+- **GitHub**: https://github.com/ace-ify
+- **Repositories**: dora-rs/dora
+
 ### trippyogi
 - **Contributions**: 2
 - **Avatar**: https://avatars.githubusercontent.com/u/43531035?v=4
@@ -486,10 +498,10 @@ total_contributors: 126
 - **GitHub**: https://github.com/imajij
 - **Repositories**: dora-rs/dora
 
-### mac146
+### messense
 - **Contributions**: 1
-- **Avatar**: https://avatars.githubusercontent.com/u/201369671?v=4
-- **GitHub**: https://github.com/mac146
+- **Avatar**: https://avatars.githubusercontent.com/u/1556054?v=4
+- **GitHub**: https://github.com/messense
 - **Repositories**: dora-rs/dora
 
 ### kaushikteja26
@@ -544,12 +556,6 @@ total_contributors: 126
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/174377329?v=4
 - **GitHub**: https://github.com/sohamc-codes
-- **Repositories**: dora-rs/dora
-
-### messense
-- **Contributions**: 1
-- **Avatar**: https://avatars.githubusercontent.com/u/1556054?v=4
-- **GitHub**: https://github.com/messense
 - **Repositories**: dora-rs/dora
 
 ### pucedoteth
@@ -748,12 +754,6 @@ total_contributors: 126
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/455140?v=4
 - **GitHub**: https://github.com/mvanhorn
-- **Repositories**: dora-rs/dora
-
-### ace-ify
-- **Contributions**: 1
-- **Avatar**: https://avatars.githubusercontent.com/u/175322711?v=4
-- **GitHub**: https://github.com/ace-ify
 - **Repositories**: dora-rs/dora
 
 ### Nitish4144
