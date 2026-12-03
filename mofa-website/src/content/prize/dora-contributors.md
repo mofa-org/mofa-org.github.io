@@ -3,7 +3,7 @@ type: "contributors"
 category: "dora"
 title: "Dora-rs Contributors"
 title_zh: "Dora-rs 贡献者"
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 repositories: ["dora-rs/dora"]
 total_contributors: 126
 ---
@@ -11,7 +11,7 @@ total_contributors: 126
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-12-02
+**最后更新**: 2026-12-03
 **总贡献者数**: 126
 **数据来源**: dora-rs/dora
 
@@ -19,7 +19,7 @@ total_contributors: 126
 
 
 ### phil-opp
-- **Contributions**: 3113
+- **Contributions**: 3118
 - **Avatar**: https://avatars.githubusercontent.com/u/1131315?v=4
 - **GitHub**: https://github.com/phil-opp
 - **Repositories**: dora-rs/dora
@@ -60,6 +60,12 @@ total_contributors: 126
 - **GitHub**: https://github.com/Mivik
 - **Repositories**: dora-rs/dora
 
+### bobdingAI
+- **Contributions**: 37
+- **Avatar**: https://avatars.githubusercontent.com/u/4655609?v=4
+- **GitHub**: https://github.com/bobdingAI
+- **Repositories**: dora-rs/dora
+
 ### Shar-jeel-Sajid
 - **Contributions**: 34
 - **Avatar**: https://avatars.githubusercontent.com/u/135236134?v=4
@@ -70,12 +76,6 @@ total_contributors: 126
 - **Contributions**: 33
 - **Avatar**: https://avatars.githubusercontent.com/u/225067484?v=4
 - **GitHub**: https://github.com/sanyyam0305
-- **Repositories**: dora-rs/dora
-
-### bobdingAI
-- **Contributions**: 33
-- **Avatar**: https://avatars.githubusercontent.com/u/4655609?v=4
-- **GitHub**: https://github.com/bobdingAI
 - **Repositories**: dora-rs/dora
 
 ### Michael-J-Ward
