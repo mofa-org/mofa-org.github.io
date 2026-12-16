@@ -3,23 +3,23 @@ type: "contributors"
 category: "dora"
 title: "Dora-rs Contributors"
 title_zh: "Dora-rs 贡献者"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 repositories: ["dora-rs/dora"]
-total_contributors: 126
+total_contributors: 127
 ---
 # Dora-rs Contributors Cache
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-12-15
-**总贡献者数**: 126
+**最后更新**: 2026-12-16
+**总贡献者数**: 127
 **数据来源**: dora-rs/dora
 
 ## Contributors Data
 
 
 ### phil-opp
-- **Contributions**: 3175
+- **Contributions**: 3179
 - **Avatar**: https://avatars.githubusercontent.com/u/1131315?v=4
 - **GitHub**: https://github.com/phil-opp
 - **Repositories**: dora-rs/dora
@@ -498,12 +498,6 @@ total_contributors: 126
 - **GitHub**: https://github.com/imajij
 - **Repositories**: dora-rs/dora
 
-### messense
-- **Contributions**: 1
-- **Avatar**: https://avatars.githubusercontent.com/u/1556054?v=4
-- **GitHub**: https://github.com/messense
-- **Repositories**: dora-rs/dora
-
 ### kaushikteja26
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/214005412?v=4
@@ -556,6 +550,18 @@ total_contributors: 126
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/174377329?v=4
 - **GitHub**: https://github.com/sohamc-codes
+- **Repositories**: dora-rs/dora
+
+### abdelrhmaneldenary
+- **Contributions**: 1
+- **Avatar**: https://avatars.githubusercontent.com/u/138318355?v=4
+- **GitHub**: https://github.com/abdelrhmaneldenary
+- **Repositories**: dora-rs/dora
+
+### messense
+- **Contributions**: 1
+- **Avatar**: https://avatars.githubusercontent.com/u/1556054?v=4
+- **GitHub**: https://github.com/messense
 - **Repositories**: dora-rs/dora
 
 ### pucedoteth
@@ -622,12 +628,6 @@ total_contributors: 126
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/39011904?v=4
 - **GitHub**: https://github.com/Goldloli
-- **Repositories**: dora-rs/dora
-
-### abdelrhmaneldenary
-- **Contributions**: 1
-- **Avatar**: https://avatars.githubusercontent.com/u/138318355?v=4
-- **GitHub**: https://github.com/abdelrhmaneldenary
 - **Repositories**: dora-rs/dora
 
 ### Nas01010101
@@ -706,6 +706,12 @@ total_contributors: 126
 - **Contributions**: 1
 - **Avatar**: https://avatars.githubusercontent.com/u/211547361?v=4
 - **GitHub**: https://github.com/HYLTE
+- **Repositories**: dora-rs/dora
+
+### Hasnaathussain
+- **Contributions**: 1
+- **Avatar**: https://avatars.githubusercontent.com/u/110020083?v=4
+- **GitHub**: https://github.com/Hasnaathussain
 - **Repositories**: dora-rs/dora
 
 ### sjh9714
