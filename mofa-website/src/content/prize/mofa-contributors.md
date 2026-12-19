@@ -3,7 +3,7 @@ type: "contributors"
 category: "mofa"
 title: "MoFA Contributors"
 title_zh: "MoFA 贡献者"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 repositories: ["mofa-org/mofa","mofa-org/mofa-new"]
 total_contributors: 74
 ---
@@ -11,7 +11,7 @@ total_contributors: 74
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-12-18
+**最后更新**: 2026-12-19
 **总贡献者数**: 74
 **数据来源**: mofa-org/mofa, mofa-org/mofa-new
 
@@ -25,7 +25,7 @@ total_contributors: 74
 - **Repositories**: mofa-org/mofa, mofa-org/mofa-new
 
 ### amosarc
-- **Contributions**: 280
+- **Contributions**: 281
 - **Avatar**: https://avatars.githubusercontent.com/u/20733031?v=4
 - **GitHub**: https://github.com/amosarc
 - **Repositories**: mofa-org/mofa
@@ -222,6 +222,18 @@ total_contributors: 74
 - **GitHub**: https://github.com/AftAb-25
 - **Repositories**: mofa-org/mofa
 
+### cshbli
+- **Contributions**: 8
+- **Avatar**: https://avatars.githubusercontent.com/u/18582329?v=4
+- **GitHub**: https://github.com/cshbli
+- **Repositories**: mofa-org/mofa
+
+### jv1i
+- **Contributions**: 8
+- **Avatar**: https://avatars.githubusercontent.com/u/22042418?v=4
+- **GitHub**: https://github.com/jv1i
+- **Repositories**: mofa-org/mofa
+
 ### SH20RAJ
 - **Contributions**: 8
 - **Avatar**: https://avatars.githubusercontent.com/u/66713844?v=4
@@ -232,18 +244,6 @@ total_contributors: 74
 - **Contributions**: 8
 - **Avatar**: https://avatars.githubusercontent.com/u/101607521?v=4
 - **GitHub**: https://github.com/xforcevesa
-- **Repositories**: mofa-org/mofa
-
-### jv1i
-- **Contributions**: 8
-- **Avatar**: https://avatars.githubusercontent.com/u/22042418?v=4
-- **GitHub**: https://github.com/jv1i
-- **Repositories**: mofa-org/mofa
-
-### cshbli
-- **Contributions**: 8
-- **Avatar**: https://avatars.githubusercontent.com/u/18582329?v=4
-- **GitHub**: https://github.com/cshbli
 - **Repositories**: mofa-org/mofa
 
 ### santu8597
@@ -258,10 +258,16 @@ total_contributors: 74
 - **GitHub**: https://github.com/GrimNej
 - **Repositories**: mofa-org/mofa
 
-### Ansh934
+### nanana2002
+- **Contributions**: 11
+- **Avatar**: https://avatars.githubusercontent.com/u/98224910?v=4
+- **GitHub**: https://github.com/nanana2002
+- **Repositories**: mofa-org/mofa, mofa-org/mofa-new
+
+### starlitxiling
 - **Contributions**: 6
-- **Avatar**: https://avatars.githubusercontent.com/u/59768120?v=4
-- **GitHub**: https://github.com/Ansh934
+- **Avatar**: https://avatars.githubusercontent.com/u/62335818?v=4
+- **GitHub**: https://github.com/starlitxiling
 - **Repositories**: mofa-org/mofa
 
 ### Gege-Wang
@@ -270,34 +276,10 @@ total_contributors: 74
 - **GitHub**: https://github.com/Gege-Wang
 - **Repositories**: mofa-org/mofa
 
-### starlitxiling
+### Ansh934
 - **Contributions**: 6
-- **Avatar**: https://avatars.githubusercontent.com/u/62335818?v=4
-- **GitHub**: https://github.com/starlitxiling
-- **Repositories**: mofa-org/mofa
-
-### nanana2002
-- **Contributions**: 11
-- **Avatar**: https://avatars.githubusercontent.com/u/98224910?v=4
-- **GitHub**: https://github.com/nanana2002
-- **Repositories**: mofa-org/mofa, mofa-org/mofa-new
-
-### amrrdev
-- **Contributions**: 5
-- **Avatar**: https://avatars.githubusercontent.com/u/138404703?v=4
-- **GitHub**: https://github.com/amrrdev
-- **Repositories**: mofa-org/mofa
-
-### Kayd-06
-- **Contributions**: 5
-- **Avatar**: https://avatars.githubusercontent.com/u/219890374?v=4
-- **GitHub**: https://github.com/Kayd-06
-- **Repositories**: mofa-org/mofa
-
-### areycruzer
-- **Contributions**: 5
-- **Avatar**: https://avatars.githubusercontent.com/u/84120511?v=4
-- **GitHub**: https://github.com/areycruzer
+- **Avatar**: https://avatars.githubusercontent.com/u/59768120?v=4
+- **GitHub**: https://github.com/Ansh934
 - **Repositories**: mofa-org/mofa
 
 ### Deepak-negi11
@@ -312,22 +294,22 @@ total_contributors: 74
 - **GitHub**: https://github.com/peterish8
 - **Repositories**: mofa-org/mofa
 
-### Nely0
-- **Contributions**: 4
-- **Avatar**: https://avatars.githubusercontent.com/u/124752826?v=4
-- **GitHub**: https://github.com/Nely0
+### areycruzer
+- **Contributions**: 5
+- **Avatar**: https://avatars.githubusercontent.com/u/84120511?v=4
+- **GitHub**: https://github.com/areycruzer
 - **Repositories**: mofa-org/mofa
 
-### batmnnn
-- **Contributions**: 4
-- **Avatar**: https://avatars.githubusercontent.com/u/122247678?v=4
-- **GitHub**: https://github.com/batmnnn
+### Kayd-06
+- **Contributions**: 5
+- **Avatar**: https://avatars.githubusercontent.com/u/219890374?v=4
+- **GitHub**: https://github.com/Kayd-06
 - **Repositories**: mofa-org/mofa
 
-### NaniToka
-- **Contributions**: 4
-- **Avatar**: https://avatars.githubusercontent.com/u/231956804?v=4
-- **GitHub**: https://github.com/NaniToka
+### amrrdev
+- **Contributions**: 5
+- **Avatar**: https://avatars.githubusercontent.com/u/138404703?v=4
+- **GitHub**: https://github.com/amrrdev
 - **Repositories**: mofa-org/mofa
 
 ### ZhangHanDong
@@ -336,16 +318,34 @@ total_contributors: 74
 - **GitHub**: https://github.com/ZhangHanDong
 - **Repositories**: mofa-org/mofa
 
+### Bhanudahiyaa
+- **Contributions**: 4
+- **Avatar**: https://avatars.githubusercontent.com/u/179860247?v=4
+- **GitHub**: https://github.com/Bhanudahiyaa
+- **Repositories**: mofa-org/mofa
+
+### NaniToka
+- **Contributions**: 4
+- **Avatar**: https://avatars.githubusercontent.com/u/231956804?v=4
+- **GitHub**: https://github.com/NaniToka
+- **Repositories**: mofa-org/mofa
+
+### batmnnn
+- **Contributions**: 4
+- **Avatar**: https://avatars.githubusercontent.com/u/122247678?v=4
+- **GitHub**: https://github.com/batmnnn
+- **Repositories**: mofa-org/mofa
+
+### Nely0
+- **Contributions**: 4
+- **Avatar**: https://avatars.githubusercontent.com/u/124752826?v=4
+- **GitHub**: https://github.com/Nely0
+- **Repositories**: mofa-org/mofa
+
 ### magic-peach
 - **Contributions**: 3
 - **Avatar**: https://avatars.githubusercontent.com/u/146705736?v=4
 - **GitHub**: https://github.com/magic-peach
-- **Repositories**: mofa-org/mofa
-
-### Bhanudahiyaa
-- **Contributions**: 3
-- **Avatar**: https://avatars.githubusercontent.com/u/179860247?v=4
-- **GitHub**: https://github.com/Bhanudahiyaa
 - **Repositories**: mofa-org/mofa
 
 ### Gopisokk
