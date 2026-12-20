@@ -3,7 +3,7 @@ type: "contributors"
 category: "dora"
 title: "Dora-rs Contributors"
 title_zh: "Dora-rs 贡献者"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 repositories: ["dora-rs/dora"]
 total_contributors: 128
 ---
@@ -11,7 +11,7 @@ total_contributors: 128
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-12-19
+**最后更新**: 2026-12-20
 **总贡献者数**: 128
 **数据来源**: dora-rs/dora
 
@@ -276,10 +276,10 @@ total_contributors: 128
 - **GitHub**: https://github.com/rahat2134
 - **Repositories**: dora-rs/dora
 
-### Supull
+### Retroqd
 - **Contributions**: 5
 - **Avatar**: https://avatars.githubusercontent.com/u/136597973?v=4
-- **GitHub**: https://github.com/Supull
+- **GitHub**: https://github.com/Retroqd
 - **Repositories**: dora-rs/dora
 
 ### Shauryan0207
