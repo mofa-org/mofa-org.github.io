@@ -3,7 +3,7 @@ type: "contributors"
 category: "mofa"
 title: "MoFA Contributors"
 title_zh: "MoFA 贡献者"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 repositories: ["mofa-org/mofa","mofa-org/mofa-new"]
 total_contributors: 73
 ---
@@ -11,7 +11,7 @@ total_contributors: 73
 
 这个文件在构建时自动更新，缓存从GitHub API获取的贡献者数据。
 
-**最后更新**: 2026-12-26
+**最后更新**: 2026-12-27
 **总贡献者数**: 73
 **数据来源**: mofa-org/mofa, mofa-org/mofa-new
 
